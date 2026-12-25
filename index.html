@@ -32,7 +32,7 @@ button{font:inherit;color:inherit;cursor:pointer;min-height:44px;touch-action:ma
 svg{display:block;width:100%;height:auto}svg.d{filter:url(#wob)}
 svg path{vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}.day svg path{vector-effect:none}
 h1,.fun{font-family:Title,"Chiron GoRound TC",Huninn,"PingFang TC",sans-serif;font-weight:400;letter-spacing:.08em;color:var(--red);text-shadow:.055em .065em 0 var(--shade)}
-h1{position:relative;font-size:clamp(46px,14vw,62px);line-height:1.16;text-align:center}h1 span{display:block}h1 span+span{font-size:1.14em;margin-top:-.06em}h1 em{display:table;margin:.45em auto 0;font-style:normal;font-size:17px;letter-spacing:.05em;line-height:1.3;background:#345e3a;color:#fff8ea;border-radius:20px;padding:3px 16px 4px;text-shadow:none}h1 svg{position:absolute;top:0;width:21%;max-width:92px;height:auto;left:0;filter:url(#pen)}h1 svg:last-of-type{left:auto;right:0}
+h1{position:relative;font-size:clamp(52px,16.8vw,74px);line-height:1.16;text-align:center}h1 span{display:block}h1 span+span{font-size:1.14em;margin-top:-.06em}h1 em{display:table;margin:.45em auto 0;font-style:normal;font-size:20px;letter-spacing:.05em;line-height:1.3;background:#345e3a;color:#fff8ea;border-radius:20px;padding:3px 16px 4px;text-shadow:none}h1 svg{position:absolute;top:-6px;width:17%;max-width:92px;height:auto;left:0;filter:url(#pen)}h1 svg:last-of-type{left:auto;right:0}
 h1 span{position:relative;text-shadow:none;color:#a82420}h1 span::before,h1 span::after{content:attr(data-t);position:absolute;left:0;top:0;width:100%;white-space:nowrap;-webkit-text-stroke:var(--w1) var(--c1);color:var(--c1);stroke-linejoin:round;z-index:-1}h1 span::after{-webkit-text-stroke:var(--w2) var(--c2);color:var(--c2);z-index:-2}h1{--w1:.17em;--c1:#fffaf0;--w2:.31em;--c2:#345e3a;isolation:isolate;cursor:pointer}@keyframes ring{50%{color:#f5b32a;-webkit-text-stroke-color:#f5b32a}}h1.glow span::after{animation:ring 2.4s ease-in-out 4}h1 em{position:relative;margin-top:.75em}h1 svg{z-index:1}
 .fun{display:flex;align-items:center;gap:.3em}.fun svg{width:1.6em;flex:none}
 h2,h3,.day b,dt{font-family:"Chiron GoRound TC",Huninn,"PingFang TC","Noto Sans TC",sans-serif!important;font-weight:800!important}.fun{font-family:Title,"Chiron GoRound TC",Huninn,sans-serif!important;font-weight:400!important}
@@ -131,7 +131,7 @@ dt{background:var(--car);color:var(--cat)}#swap:disabled{opacity:1;background:va
 @media (min-width:900px) and (min-height:580px),(min-width:680px) and (min-height:880px){
 :root{
 --cols:300px;--body:15px;--band:12px 18px;--ctl-h:38px;                       /* 欄寬、基本字級、區塊內距、按鈕高 */
---h1:43px;--em-fs:17px;--em-pad:3px 16px 4px;--em-top:.75em;--pal-w:21%;--pal-top:0;--h2:23px;--fun:27px; /* 標題、吐司與蛋寶寶 */
+--h1:43px;--em-fs:17px;--em-pad:3px 16px 4px;--em-top:.75em;--pal-w:16.5%;--pal-top:0;--h2:23px;--fun:27px; /* 標題、吐司與蛋寶寶 */
 --pick-gap:8px;--lab:14px;--clear:13px;--msg:14px;--make:16px;                /* 選食材區 */
 --tray-pad:5px 8px 9px;--tray-gap:6px;--chip-w:calc(25% - 5px);--chip-h:54px;--chip-pad:4px 1px 3px;--chip-fs:13px;--chip-svg:32px;--chip-x:16px;--mini-svg:24px; /* 我選的食材 */
 --tab-fs:14px;--tab-h:40px;--tab-gap:7px 6px;                                 /* 分類按鈕 */
@@ -145,7 +145,7 @@ html,body{height:100%}
 body{display:grid;overflow:hidden;font-size:var(--body);line-height:1.45;grid-template:"pick week" auto "pick one" minmax(0,1fr) "pick foot" auto/var(--cols) minmax(0,1fr)}
 #jump,#nav{display:none!important}
 .band{padding:var(--band)}button{min-height:38px}.b{padding:4px 12px}.go{font-size:16px}
-h1{font-size:var(--h1)}h1 span{font-size:var(--t1,1em)}h1 span+span{font-size:var(--t1,1.14em)}h1 em{font-size:var(--em-fs);padding:var(--em-pad);margin-top:var(--em-top)}h1 svg{width:var(--pal-w);top:var(--pal-top)}
+h1{font-size:var(--h1)}h1 span{font-size:calc(var(--t1,1em)*1.2)}h1 span+span{font-size:calc(var(--t1,1.14em)*1.2)}h1 em{font-size:calc(var(--em-fs)*1.2);padding:var(--em-pad);margin-top:var(--em-top)}h1 svg{width:var(--pal-w);top:var(--pal-top)}
 h2{font-size:var(--h2)}.fun{font-size:var(--fun)}
 /* 選食材 */
 #pick{grid-area:pick;display:flex;flex-direction:column;gap:var(--pick-gap);overflow:auto;padding-block:9px 6px}#pick>*{margin:0!important;flex:none}#pick .row{gap:7px}#pick h1+p{font-size:14px}
@@ -178,21 +178,22 @@ h2{font-size:var(--h2)}.fun{font-size:var(--fun)}
 @media (min-width:1300px) and (min-height:740px){:root{--cols:360px;--day-b:17px;--step-fs:16px;--tip-fs:16px;--msg:16px;--ing-svg:46px;--ing-fs:14px}}
 /* 大螢幕 */
 @media (min-width:1600px) and (min-height:850px){:root{--cols:430px;--body:18px;--h1:64px;--h2:31px;--fun:42px;--pick-gap:4px;--day-b:21px;--day-s:15px;--step-fs:18px;--step-n:25px;--tip-fs:18px;--foot:15px;--ing-svg:62px;--ing-fs:16px;--chip-fs:16px;--tab-fs:17px;--lab:17px;--clear:17px;--top-pad:190px;--sw-w:180px;--swap-fs:17px;--note:15px;--use-fs:17px;--use-svg:46px;--dl-gap:8px;--dt:36px;--dt-fs:20px}#pick h1+p{font-size:18px}}
+@media (min-width:1600px) and (min-height:850px) and (max-height:1080px){#pick h1+p{display:none}}
 /* 橫放、高度夠 */
 @media (min-width:900px) and (min-height:691px) and (orientation:landscape){:root{--tray-pad:9px 11px 16px;--tray-gap:9px 8px;--chip-w:calc(25% - 6px);--chip-h:60px;--chip-pad:6px 1px 5px;--chip-svg:36px}#tray{margin:2px 0 10px!important}}
 /* 比較矮：標題排成一行 */
 @media (min-width:900px) and (min-height:580px) and (max-height:799px){:root{--h1:33px;--t1:33px;--em-fs:14px;--em-pad:1px 14px 2px;--em-top:5px;--pal-w:42px;--pal-top:6px;--pick-gap:7px}h1{letter-spacing:.03em!important}h1 span,h1 span+span{display:inline-block;margin:0}#pick h1+p{display:none}}
-@media (min-width:900px) and (min-height:580px) and (max-height:690px){:root{--tab-h:32px;--pick-gap:5px;--ing-pad:3px 1px;--ing-mb:0}}
+@media (min-width:900px) and (min-height:580px) and (max-height:690px){:root{--em-top:2px;--tab-h:32px;--pick-gap:5px;--ing-pad:3px 1px;--ing-mb:0}}
 /* 平板橫放：左邊選食材佔三分之一，圖和按鈕放大 */
-@media (min-width:900px) and (max-width:1399px) and (min-height:580px) and (orientation:landscape){:root{--cols:33.333%;--band:12px 16px;--days-gap:7px;--day-pad:4px 6px 6px;--t1:42px;--em-fs:16px;--pal-w:56px;--pal-top:4px;--tab-fs:16px;--lab:16px;--clear:16px;--ing-fs:15px;--chip-fs:15px;--top-gap:14px}}
+@media (min-width:900px) and (max-width:1399px) and (min-height:580px) and (orientation:landscape){:root{--cols:33.333%;--band:12px 16px;--days-gap:7px;--day-pad:4px 6px 6px;--t1:42px;--em-fs:16px;--pal-w:44px;--pal-top:14px;--tab-fs:16px;--lab:16px;--clear:16px;--ing-fs:15px;--chip-fs:15px;--top-gap:14px}}
 @media (min-width:900px) and (max-width:1399px) and (min-height:691px) and (orientation:landscape){:root{--ing-svg:50px;--ing-pad:6px 1px;--grid-gap:9px;--many-gap:7px;--chip-svg:46px;--chip-x:18px;--tab-h:42px;--ctl-h:44px;--make:18px;--msg:15px}
 /* 選超過四樣：左欄收緊一點 */
 #pick.full{--pick-gap:6px;--tray-pad:7px 11px 12px;--chip-h:54px;--chip-pad:4px 1px 3px;--chip-svg:36px;--ing-svg:42px;--ing-pad:4px 1px;--tab-h:38px;--ctl-h:40px;--msg:14px}.full #tray{margin:0 0 4px!important}.full #own,.full #add .b,.full #make{padding-block:4px}}
-@media (min-width:900px) and (max-width:1099px) and (min-height:580px) and (orientation:landscape){:root{--cols:31%;--t1:36px;--pal-w:46px}}
+@media (min-width:900px) and (max-width:1099px) and (min-height:580px) and (orientation:landscape){:root{--cols:31%;--t1:36px;--pal-w:28px!important;--pal-top:22px}h1{letter-spacing:0!important}}
 @media (min-width:900px) and (max-width:1399px) and (min-height:580px) and (max-height:690px) and (orientation:landscape){:root{--t1:36px;--pal-w:46px;--week-top:7px;--day-b:14px;--day-art:2px;--one-gap:7px;--one-top:6px;--use-svg:21px;--use-fs:13px;--use-in:3px;--use-gap:0 8px;--use-top:1px;--six-top:3px;--dl-gap:2px;--dl-top:3px;--step-gap:9px;--step-pad:5px 6px;--step-art:26px;--step-fs:13px;--step-lh:1.3;--step-n:16px;--tip-y:3px}}
 /* 平板直放：選食材在上面，分左右兩欄 */
 @media (min-width:680px) and (max-width:1100px) and (min-height:880px) and (orientation:portrait){
-:root{--h1:40px;--t1:1em;--em-fs:14px;--em-pad:1px 14px 2px;--em-top:6px;--pal-w:50px;--pal-top:4px;--band:9px 18px;--week-top:9px;--tray-pad:4px 7px 6px;--mini-svg:25px;--tab-gap:6px;--use-svg:22px;--six-top:3px;--dl-top:3px;--dl-gap:2px;--step-art:24px;--step-lh:1.3;--tip-y:4px;--one-gap:8px}
+:root{--h1:40px;--t1:1em;--em-fs:14px;--em-pad:1px 14px 2px;--em-top:6px;--pal-w:33px;--pal-top:18px;--band:9px 18px;--week-top:9px;--tray-pad:4px 7px 6px;--mini-svg:25px;--tab-gap:6px;--use-svg:22px;--six-top:3px;--dl-top:3px;--dl-gap:2px;--step-art:24px;--step-lh:1.3;--tip-y:4px;--one-gap:8px}
 body{grid-template:"pick" auto "week" auto "one" minmax(0,1fr) "foot" auto/minmax(0,1fr)}
 h1{letter-spacing:.05em}h1 span,h1 span+span{display:inline-block;margin:0}#deco,#pick h1+p{display:none!important}
 #pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-rows:auto auto auto auto;gap:7px 22px;align-items:start}#pick>*{grid-column:1}#tray{grid-row:2}#pick>div.row:has(#make){grid-row:3}#pick>#add{grid-row:4}
